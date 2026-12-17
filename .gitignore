@@ -1,0 +1,10 @@
+# 기기에서 받은 덤프. 리디 펌웨어, 책, 계정 정보가 들어 있으니 어디에도 올리지 않는다.
+backup/
+*.img
+*.chunks.txt
+# 빌드 결과와 서명 키
+build/
+tools/bin/
+*.keystore
+__pycache__/
+.DS_Store
