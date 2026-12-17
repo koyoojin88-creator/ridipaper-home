@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// © 2026 고유진
 // fastboot 으로 이미지를 RAM 에 올려 한 번 부팅만 한다(download + boot). flash·erase·oem 은 이 도구에 없다.
 // 맥 공식 fastboot 이 장치 클래스 255 인 Netronix fastboot 을 못 잡아서 libusb 로 직접 말한다.
 // 빌드: tools/build_tools.sh

@@ -1,4 +1,6 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# © 2026 고유진
 # 빌드한 런처(build/launcher/home.apk)를 평소 모드 ADB 로 덮어 깐다.
 #
 # 런처가 화면에 떠 있을 때 그냥 `adb install -r` 하면, 패키지가 잠깐 빠진 틈에 시스템이 홈을 다시 띄우려다

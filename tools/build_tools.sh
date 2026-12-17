@@ -1,4 +1,6 @@
 #!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# © 2026 고유진
 # fbget·fbboot·usbdesc 를 빌드해 tools/bin/ 에 둔다. libusb-1.0 이 필요하다.
 #   tools/build_tools.sh                  pkg-config 로 찾는다(brew install libusb pkg-config)
 #   LIBUSB=<설치한 폴더> tools/build_tools.sh  직접 빌드한 libusb(--prefix 로 준 폴더)를 쓴다

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# © 2026 고유진
 """RAM 부팅한 기기에서 받은 덤프를 4MB 조각마다 기기의 SHA1 과 견주고, 다른 조각은 다시 받아 끼운다.
 
   python3 tools/verify_image.py <덤프 파일> </dev/block/...>

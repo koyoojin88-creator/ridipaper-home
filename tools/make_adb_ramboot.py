@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# © 2026 고유진
 """PaperProKitchen 의 recovery_adb_r13.img 에서 커널은 그대로 두고, 램디스크를 'ADB 만 켜는' 판으로 바꿔 새 boot 이미지를 만든다.
 
 목적은 fastboot boot 으로 RAM 에만 올려 eMMC 를 읽기 전용으로 백업하는 것이다. 그래서 원본에서 아래를 뺀다.

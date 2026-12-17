@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# © 2026 고유진
 # install_launcher.sh 가 source 한다. 기종이 RIDIPAPER(ro.product.model)인 평소 모드 기기 하나를 골라 ANDROID_SERIAL 로 내보낸다.
 # 같이 꽂아 둔 휴대폰이나 에뮬레이터에 잘못 깔지 않게 하려는 것이다.
 pick_device() {   # $1 = adb 경로. 고르면 0, 없으면 1.

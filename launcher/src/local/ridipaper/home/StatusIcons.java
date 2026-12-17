@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// © 2026 고유진
 package local.ridipaper.home;
 
 import android.bluetooth.BluetoothAdapter;

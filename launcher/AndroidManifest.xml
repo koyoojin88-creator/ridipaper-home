@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- © 2026 고유진 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="local.ridipaper.home"
     android:versionCode="1"

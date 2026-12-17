@@ -1,4 +1,6 @@
 #!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# © 2026 고유진
 # 맥 전용(ioreg). fastboot 모드가 나타날 때마다 ADB 전용 이미지를 RAM 부팅하고, USB 변화를 시각과 함께 남긴다. recovery ADB 가 붙으면 끝낸다.
 cd "$(dirname "$0")/.."
 A=${ADB:-adb}

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// © 2026 고유진
 // 지정한 VID:PID 장치의 설정·인터페이스·엔드포인트 디스크립터를 읽어 출력한다. 읽기만 한다.
 // 빌드: tools/build_tools.sh
 // 사용: tools/bin/usbdesc 18d1 0d02 [초]   // 장치가 나타날 때까지 [초] 기다린다(기본 60)

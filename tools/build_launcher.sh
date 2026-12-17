@@ -1,4 +1,6 @@
 #!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# © 2026 고유진
 # launcher/ 를 Gradle 없이 빌드해 build/launcher/home.apk 를 만든다.
 # 쓰는 것: Android Studio 내장 JDK, SDK build-tools 36.0.0, platforms/android-36 의 android.jar(컴파일용), d8 --min-api 19.
 # 서명은 build/launcher/debug.keystore(없으면 만든다). 기기 4.4 는 v1(JAR) 서명이 필요하다.

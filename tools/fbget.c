@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// © 2026 고유진
 // 최소 fastboot 질의 도구. 맥의 fastboot 이 장치 클래스 255 인 Netronix fastboot 을 못 잡아서 libusb 로 직접 말한다.
 // getvar 만 보낸다. 다른 명령(boot, flash, erase, oem, reboot 등)은 코드에서 거부한다.
 // 빌드: tools/build_tools.sh

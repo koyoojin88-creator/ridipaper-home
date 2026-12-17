@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# © 2026 고유진
 """안드로이드 boot/recovery 이미지(헤더 v0)를 풀어 kernel, ramdisk 와 램디스크 안 파일들을 꺼낸다.
 
   python3 -I tools/unpack_bootimg.py <이미지> <출력폴더>
